@@ -10,7 +10,7 @@
 
 # TO DO
 * JavaDoc
-* Prendre en compte la position des autres tondeuses lors du parcours d'une tondeuse
+* Prendre en compte la position des autres tondeuses lors du parcours d'une tondeuse : si 1 tondeuse se trouve sur la position calculée--> Stopper la tondeuse
 
 
 
