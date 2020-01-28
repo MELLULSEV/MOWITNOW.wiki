@@ -6,7 +6,7 @@
 
 # Tests
 * Par ligne de commande dans le dossier des jar décompréssés
-`java Main/MowItNow monchemin/MowItNow.txt`
+* `java Main/MowItNow monchemin/MowItNow.txt`
 * Par exécution de la classe Test. Tous les tests présents dans cette class génèrent un stop anticipé de la tondeuse
 
 # TO DO
