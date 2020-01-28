@@ -2,11 +2,12 @@
 
 * Eclipse Oxygen
 * JDK 1.8
-* Junit
+* Junit5
 
-# Test
-* Par ligne de commande en précisant en argument le chemin du fichier
-* Par exécution de la classe Test
+# Tests
+* Par ligne de commande dans le dossier des jar décompréssés
+`java Main/MowItNow monchemin/MowItNow.txt`
+* Par exécution de la classe Test. Tous les tests présents dans cette class génèrent un stop anticipé de la tondeuse
 
 # TO DO
 * JavaDoc
